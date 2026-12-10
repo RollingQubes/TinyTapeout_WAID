@@ -1,10 +1,10 @@
 
 # Tiny Tapeout project information
 project:
-  title:        ""      # Project title
-  author:       ""      # Your name
+  title:        ""      # WAID
+  author:       ""      # Kester
   discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
-  description:  ""      # One line description of what your project does
+  description:  ""      # Eight switches grow a cube-shaped community that fades when sustained demand exhausts its resources
   language:     "Verilog" # other examples include SystemVerilog, Amaranth, VHDL, etc
   clock_hz:     25175000       # Clock frequency in Hz (or 0 if not applicable)
 
@@ -22,24 +22,24 @@ project:
 # The pinout of your project. Leave unused pins blank. DO NOT delete or add any pins.
 pinout:
   # Inputs
-  ui[0]: ""
-  ui[1]: ""
-  ui[2]: ""
-  ui[3]: ""
-  ui[4]: ""
-  ui[5]: ""
-  ui[6]: ""
-  ui[7]: ""
+  ui[0]: "COMMUNITY_SWITCH_0"
+  ui[1]: "COMMUNITY_SWITCH_1"
+  ui[2]: "COMMUNITY_SWITCH_2"
+  ui[3]: "COMMUNITY_SWITCH_3"
+  ui[4]: "COMMUNITY_SWITCH_4"
+  ui[5]: "COMMUNITY_SWITCH_5"
+  ui[6]: "COMMUNITY_SWITCH_6"
+  ui[7]: "COMMUNITY_SWITCH_7"
 
   # Outputs
-  uo[0]: "R1"
-  uo[1]: "G1"
-  uo[2]: "B1"
-  uo[3]: "VSync"
-  uo[4]: "R0"
-  uo[5]: "G0"
-  uo[6]: "B0"
-  uo[7]: "HSync"
+  uo[0]: "VGA_R1"
+  uo[1]: "VGA_G1"
+  uo[2]: "VGA_B1"
+  uo[3]: "VGA_VSYNC"
+  uo[4]: "VGA_R0"
+  uo[5]: "VGA_G0"
+  uo[6]: "VGA_B0"
+  uo[7]: "VGA_HSYNC"
 
   # Bidirectional pins
   uio[0]: ""
