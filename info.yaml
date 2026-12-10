@@ -1,10 +1,10 @@
 
 # Tiny Tapeout project information
 project:
-  title:        ""      # WAID
-  author:       ""      # Kester
-  discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
-  description:  ""      # Eight switches grow a cube-shaped community that fades when sustained demand exhausts its resources
+  title:        "WAID"      # WAID
+  author:       "kester"      # Kester
+  discord:      "-"      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
+  description:  "-"      # Eight switches grow a cube-shaped community that fades when sustained demand exhausts its resources
   language:     "Verilog" # other examples include SystemVerilog, Amaranth, VHDL, etc
   clock_hz:     25175000       # Clock frequency in Hz (or 0 if not applicable)
 
