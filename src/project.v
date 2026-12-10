@@ -7,7 +7,7 @@
 // https://doi.org/10.1177/00359157730661P202
 `default_nettype none
 
-module tt_um_vga_example #(
+module tt_um_RollingQube_WAID #(
     parameter CHAIN_LAYOUT = 1'b0
 )(
     input  wire [7:0] ui_in,
